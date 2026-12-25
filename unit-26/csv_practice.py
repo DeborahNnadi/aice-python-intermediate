@@ -6,16 +6,20 @@ departments = [
         {"course": "Human resources", "duration": "3years"},
     ]
 
-with open("departments.csv", "w") as file:
-    #write the header row
+with open("departments.csv", "w", newline="") as file:
+    fieldnames = ["course", "duration"]
+    writer = csv.DictWriter(file, fieldnames=fieldnames)
+    writer.writeheader()
+    writer.writerows(departments)
 
-    file.write("course, duration\n")
-    #write each department record
+#Reading with csv.Dictreader
+with open("departments.csv", "r") as file:
+    reader = csv.DictReader(file)
 
-    for department in departments:
-        line = f"{department['course']}, {department['duration']}\n"
-        file.write(line)
 
-print("csv file written.")
+    for row in reader:
+        print(f"Course: {row['course']}, Duration: {row['duration']}")
+
+
 
 
