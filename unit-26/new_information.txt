@@ -1,0 +1,6 @@
+ADDITIONAL INFORMATION
+==============================
+01. name: Chisom anya, course: Agriculture
+02. name: Mila Hura, course: Dentistry
+03. name: Dani Mani, course: Political science
+04. name: Yousef Hussaini, course: Medicine
